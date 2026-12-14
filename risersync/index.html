@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiserSync: plumbing riser diagrams from your Revit model</title>
+<meta name="description" content="RiserSync draws the sanitary and vent riser from your Revit plumbing model: stacks, branches, fixtures, pipe sizes, DFU and the building drain. Free 30-day trial.">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<nav>
+  <a class="home" href="/">Kelsen Owens</a>
+  <a href="/risersync/">RiserSync</a>
+  <a href="#pricing">Pricing</a>
+  <a href="/risersync/license/">License</a>
+  <a href="/privacy/">Privacy</a>
+</nav>
+<header>
+  <h1>Plumbing riser diagrams, drawn from your Revit model</h1>
+  <p class="lead">RiserSync draws a flat sanitary and vent riser for your drawing set from the piping you've already modeled: every stack, branch and fixture, with pipe sizes, fixture units and the building drain. When the model changes, draw it again: it keeps your edits and tells you what changed.</p>
+  <div class="buttons">
+    <a class="button primary" href="#get">Start the free 30-day trial</a>
+    <a class="button secondary" href="#pricing">Pricing</a>
+  </div>
+</header>
+
+<figure>
+  <img src="riser.png" alt="A sanitary and vent riser drawn by RiserSync: two stacks over five floors, each floor's fixtures labeled with fixture units, pipe sizes on every segment, and the building drain along the bottom.">
+  <figcaption>Part of a riser RiserSync drew for a 12-story test building. Every line is a detail component that knows its pipe, and every label is a tag.</figcaption>
+</figure>
+
+<section>
+  <h2>What it draws</h2>
+  <div class="grid">
+    <div>
+      <h3>Drawn the way US riser sets are drawn</h3>
+      <p>Single line, not to scale, floors as evenly spaced lines, one tagged line per stack. Drains solid, vents dashed beside them, sized VTRs, traps under fixtures, cleanouts labeled by type, and the building drain along the bottom with where it goes.</p>
+    </div>
+    <div>
+      <h3>Sizes and fixture units</h3>
+      <p>Pipe sizes from the model on every segment, and drainage fixture units added up stack by stack, at each stack's foot or on every segment. Your code's DFU values come from your families, or from a table you fill in once.</p>
+    </div>
+    <div>
+      <h3>Draw it again</h3>
+      <p>When the plumbing changes, the riser updates in the same view. What you moved stays moved, text you rewrote keeps your wording, and the summary lists what changed in the model, floor by floor, so you know where to start checking.</p>
+    </div>
+    <div>
+      <h3>Typical floors, if you want them</h3>
+      <p>Draw every floor, or draw identical floors once with TYPICAL AS BELOW FLOOR above. A floor that differs from its typical is drawn on its own and called out.</p>
+    </div>
+    <div>
+      <h3>Real models, gaps and all</h3>
+      <p>Fixtures from the architect's model that aren't connected, branches that stop just short of a stack, outlets that miss the building drain: RiserSync draws its best reading of the model, tags each such place INFERRED on the riser, and lists each one so it can be fixed in the model.</p>
+    </div>
+    <div>
+      <h3>Your office's standards</h3>
+      <p>Use RiserSync's components or your own detail items and line styles, your text types, title and drain note. Set it once in your template.</p>
+    </div>
+  </div>
+</section>
+
+<section id="get">
+  <h2>Try it free for 30 days</h2>
+  <p>RiserSync is on its way to Autodesk's Design and Make Marketplace for Revit 2025 and 2027, and 2026 once it's tested. Until the listing is live, write to <a href="mailto:runresize@gmail.com?subject=RiserSync%20trial">runresize@gmail.com</a> and we'll send the installer. The trial starts the first time you click Draw Riser and lasts 30 days, longer while licenses aren't on sale yet. It has every feature and needs no account or card.</p>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <!-- The price is stated here, in /risersync/refunds/ (the policy), and in docs/risersync-store-listing.md. Change all three together. -->
+  <div class="price">
+    <div><span class="amount">$490</span> <span class="per">per user, per year, plus any sales tax</span></div>
+    <p>or $59 per user per month. Everything included, for one user on up to three computers.</p>
+    <p><b>Founding price: $390 per user per year</b> for the first 20 yearly subscriptions, or those bought in the first 90 days after sales open if that ends sooner. It stays $390 at every renewal for as long as you keep the subscription.</p>
+    <div class="buttons"><a class="button primary" href="/risersync/buy/">Buy RiserSync</a></div>
+    <p class="small">Renews automatically until you cancel. Cancel any time online in the <a href="https://polar.sh/risersync/portal">customer portal</a>; your license runs to the end of the paid period. Yearly payments are refundable within 30 days; the first monthly payment within 14 days. <a href="/risersync/refunds/">Refund and Cancellation Policy</a> · <a href="/risersync/license/">License Agreement</a> · Sold by Polar Software, Inc., our reseller and merchant of record.</p>
+  </div>
+  <p>Licenses aren't on sale yet; until they are, RiserSync runs as a free trial. Polar Software, Inc. is our reseller and merchant of record: it takes the payment and handles sales tax and invoices. Your license key appears right after payment and in your customer portal. Paste it into RiserSync's License dialog. Use of RiserSync is governed by the <a href="/risersync/license/">RiserSync License Agreement</a>.</p>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <h3>Which Revit versions?</h3>
+  <p>Revit 2025 and 2027, on Windows. Revit 2026 support is being tested.</p>
+  <h3>Does it send our models anywhere?</h3>
+  <p>No. RiserSync runs inside Revit on your computer. To check a license key it sends the key to Polar's license server about once a week (and the computer's name when you activate it), and it keeps working offline for up to 30 days. During the trial it reads a small file from this website. Details in the <a href="/privacy/">privacy policy</a>.</p>
+  <h3>Where do the fixture unit values come from?</h3>
+  <p>RiserSync includes no plumbing code tables. Fixture unit values come from your fixture families or from values your office enters once in Settings. Check them against the code your project is permitted under. IPC and UPC are trademarks of their respective owners.</p>
+  <h3>Can I trust the sizes?</h3>
+  <p>Sizes on the riser are the sizes in your model, and fixture units are the values in your families or Settings. RiserSync doesn't check either against a code. Its summary lists what it noticed (connections it inferred, fixtures with no fixture units, stack bases with no cleanout) as a place to start your check, not a substitute for it. Check every riser before it's issued, as you would any drawing.</p>
+  <h3>Several licenses for an office?</h3>
+  <p>Buy one per user; each comes with its own key. Several can be bought under one email address.</p>
+  <h3>Water risers, HVAC, older Revit?</h3>
+  <p>Not yet. Write to us if you need them; requests decide what comes next.</p>
+</section>
+
+<footer>
+  <p>RiserSync draws what's in your model. It doesn't design plumbing, size pipes or check any code. Where the model is incomplete it draws its best reading, marks it, and lists each case. The person responsible for the drawings must check every riser against the model, the plans and the adopted plumbing code before it's issued.</p>
+  <p>Kelsen Owens · Oahu, Hawaii · Support: <a href="mailto:runresize@gmail.com">runresize@gmail.com</a></p>
+  <p><a href="/risersync/license/">License agreement</a> · <a href="/risersync/refunds/">Refunds and cancelling</a> · <a href="/privacy/">Privacy policy</a> · <a href="https://polar.sh/risersync/portal">Customer portal</a></p>
+  <p>Autodesk and Revit are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries. RiserSync is not made, sponsored or endorsed by Autodesk.</p>
+</footer>
+</body>
+</html>
