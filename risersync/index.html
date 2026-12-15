@@ -61,7 +61,18 @@
 
 <section id="get">
   <h2>Try it free for 30 days</h2>
-  <p>RiserSync is on its way to Autodesk's Design and Make Marketplace for Revit 2025, 2026 and 2027. Until the listing is live, write to <a href="mailto:runresize@gmail.com?subject=RiserSync%20trial">runresize@gmail.com</a> and we'll send the installer. The trial starts the first time you click Draw Riser and lasts 30 days, longer while licenses aren't on sale yet. It has every feature and needs no account or card.</p>
+  <div class="buttons">
+    <a class="button primary" href="https://github.com/kelsen-owens/kelsen-owens.github.io/releases/download/risersync-1.0.0/RiserSync-1.0.0.zip">Download RiserSync 1.0.0</a>
+    <span class="small">2.2 MB zip · Revit 2025, 2026 and 2027 on Windows</span>
+  </div>
+  <ol>
+    <li>Unzip it. Inside is one folder, RiserSync.bundle.</li>
+    <li>Paste <code>%APPDATA%\Autodesk\ApplicationPlugins</code> into File Explorer's address bar (create the ApplicationPlugins folder if it's missing) and move RiserSync.bundle into it.</li>
+    <li>Start Revit. It asks whether to load RiserSync, because the add-in isn't code-signed. Choose <b>Always Load</b>.</li>
+    <li>Open a model with sanitary piping, then <b>Add-Ins</b> tab &gt; <b>RiserSync</b> &gt; <b>Draw Riser</b>.</li>
+  </ol>
+  <p>The trial starts the first time you click Draw Riser and lasts 30 days, longer while licenses aren't on sale yet. It has every feature and needs no account or card. RiserSync is also on its way to Autodesk's Design and Make Marketplace.</p>
+  <p class="small">For IT: it's one folder in the user's profile, plus the trial and license state under HKEY_CURRENT_USER\Software\RiserSync. To install it for everyone on a computer, put the folder in %PROGRAMDATA%\Autodesk\ApplicationPlugins instead. Uninstalling means deleting the folder. SHA-256 of the zip: B37CF117B5B1B33FB836EF1364522FCA9F32BF8FF3BE7C21B6A4C823E9EA2904</p>
 </section>
 
 <section id="pricing">
